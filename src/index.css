@@ -1,0 +1,20 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: #eef5f1;
+  color: #12261f;
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+.page {
+  width: min(1000px, 100% - 32px);
+  margin: 32px auto;
+}
