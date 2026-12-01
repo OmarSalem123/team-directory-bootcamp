@@ -1,15 +1,25 @@
 
-function DepartmentList({team}) {
-    const departments = [...new Set(team.map((member) => member.department))];
-    console.log(departments);
+function DepartmentList({team, departments, selectedDepartment, setDepartment}) {
+    const options = ['كل الموظفين', ...departments]
     return (
         <>
             <ul className="departments">
-                {departments.map((department) => {
-                    const count = team.filter((member) => member.department === department).length
+                {options.map((department) => {
+                    const count = department === "كل الموظفين" ?
+                    team.length : 
+                    team.filter((member) => 
+                        member.department === department).length
+
+                    const isSelected = department === selectedDepartment;
                     return (
                         <li key={department}>
-                            {department} <strong>{count}</strong>
+                            <button
+                            type="button"
+                            className={isSelected ? "chip selected" : "chip"}
+                            onClick={() => setDepartment(department)}
+                            >
+                                {department} <strong>{count}</strong>
+                            </button>
                         </li>
                     )
                 })}
