@@ -1,6 +1,17 @@
-function SearchBar() {
+function SearchBar({onChange , value}) {
     return(
-        <h1>search</h1>
+        <div className="search">
+            <label htmlFor="search">ابحث بالأسم او المنصب</label>
+            <div className="search-row">
+                <input
+                    id="search"
+                    type="search"
+                    value={value}
+                    onChange={(e) => onChange(e.target.value)}
+                    placeholder="باريستا أو مدير"
+                />
+            </div>
+        </div>
     )
 }
 

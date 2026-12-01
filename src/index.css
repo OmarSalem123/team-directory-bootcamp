@@ -18,13 +18,3 @@ h2 {
   width: min(1000px, 100% - 32px);
   margin: 32px auto;
 }
-
-button {
-  font: inherit;
-  padding: 8px 14px;
-  border: 0;
-  border-radius: 10px;
-  background: #0e4d3a;
-  color: #ffffff;
-  cursor: pointer;
-}
